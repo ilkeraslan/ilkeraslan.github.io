@@ -1,5 +1,24 @@
-/* Valise: accent on top of the shared site styles (/mundig/assets/mundig.css). */
+/* Valise: colours and the start page, on top of base.css. */
 :root{--ground:#FBF6F1;--red:#E8573A;--blue:#B8402A;--blue-bg:#FBE7DF}
+.hero{padding:3.5rem 0 2.5rem;text-align:center}
+.hero .wrap{display:flex;flex-direction:column;align-items:center}
+.app-icon{width:128px;height:128px;border-radius:28px;box-shadow:0 10px 30px rgba(180,60,40,.25);margin-bottom:1.5rem}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,6vw,3.6rem);letter-spacing:-.03em;line-height:1.05;margin:0 0 1rem}
+.hero .lead{margin:0 auto 1.5rem}
+.btn{display:inline-block;padding:.85rem 1.6rem;border-radius:999px;font-weight:600;text-decoration:none;color:#fff;background:linear-gradient(135deg,#C24A2C,#BD3357)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn-soon{background:var(--surface);color:var(--ink);border:1px solid var(--border-strong)}
+.hero .cta{margin:.25rem 0 0}
+.fine{color:var(--text2);font-size:.95rem;margin:.9rem 0 0}
+.features{padding:2rem 0;background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.features h2,.plus h2{font-family:var(--display);font-weight:800;letter-spacing:-.02em}
+.grid{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem}
+.grid li{background:var(--ground);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem}
+.grid h3{margin:.4rem 0 .3rem;font-size:1.15rem}
+.grid p{margin:0;color:var(--text2)}
+.emoji{font-size:1.8rem;line-height:1}
+.plus{padding:2.5rem 0 3rem}
+.links{margin-top:2rem}
 .brand::before{width:.8rem;height:.8rem;border-radius:50%;background:linear-gradient(135deg,#FA7842,#EB426E)}
 .lang-switch{color:var(--text2);font-weight:600;font-size:.95rem;padding:.6rem 0}
 .lang-switch a{display:inline;padding:0}
