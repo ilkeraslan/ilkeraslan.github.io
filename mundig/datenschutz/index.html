@@ -42,12 +42,12 @@
 <article class="legal">
   <div class="wrap narrow">
     <h1>Datenschutzerklärung</h1>
-    <p class="meta">für die App mündig, das Web-Dashboard für Lehrpersonen und diese Website · Stand: 28. November 2026 · Version 1.0</p>
+    <p class="meta">für die App mündig, das Web-Dashboard für Lehrpersonen und diese Website · Stand: 8. Dezember 2026 · Version 1.1</p>
 
     <div class="summary-box">
       <p><strong>Das Wichtigste in Kürze</strong></p>
       <ul>
-        <li>Wir bearbeiten nur die Daten, die mündig zum Funktionieren braucht: E-Mail-Adresse (oder Apple-Relay-Adresse), freiwillige Profilangaben, Lernresultate, Klassenmitgliedschaften und Käufe. Kein Geburtsdatum, kein Standort, keine Kontakte, keine Fotos.</li>
+        <li>Wir bearbeiten nur die Daten, die mündig zum Funktionieren braucht: E-Mail-Adresse (oder Apple-Relay-Adresse; bei Google-Anmeldung die E-Mail-Adresse Ihres Google-Kontos), freiwillige Profilangaben, Lernresultate, Klassenmitgliedschaften und Käufe. Kein Geburtsdatum, kein Standort, keine Kontakte, keine Fotos.</li>
         <li>Keine Werbung, keine Tracking- oder Werbe-SDKs von Dritten, kein Verkauf von Daten.</li>
         <li>Unsere Datenbank liegt bei Supabase in Zürich (Schweiz).</li>
         <li>Ihre Stimme verlässt das iPhone nie. Für die KI-Examinatorin wird – nur mit Ihrer ausdrücklichen Einwilligung – der Text Ihrer Antwort ohne Namen und E-Mail an Anthropic in den USA gesendet.</li>
@@ -98,12 +98,12 @@
     <p>Fall des Tages, Gratis-Fälle, Gesetzbuch, Gratis-Graphenaufgaben und Kurzfragen können Sie ohne Konto nutzen. Ihr Lernfortschritt wird dann nur auf Ihrem Gerät gespeichert. Damit die App Inhaltsaktualisierungen laden kann, verbindet sie sich mit unserem Server; dabei wird technisch bedingt Ihre IP-Adresse übermittelt und in Server-Protokollen des Hosting-Anbieters kurzzeitig gespeichert (siehe <a href="#aufbewahrung">Ziffer 9</a>). Wir werten diese Protokolle nicht zur Identifikation von Personen aus.</p>
 
     <h3 id="konto">3.2 Konto und Profil</h3>
-    <p>Ein Konto brauchen Sie für Synchronisation zwischen Geräten, Käufe auf mehreren Geräten, Klassen, die mündliche Prüfung und den Lernplan. Sie melden sich mit «Mit Apple anmelden» oder mit einem Anmeldelink per E-Mail an. Wir bearbeiten:</p>
+    <p>Ein Konto brauchen Sie für Synchronisation zwischen Geräten, Käufe auf mehreren Geräten, Klassen, die mündliche Prüfung und den Lernplan. Sie melden sich mit «Mit Apple anmelden», mit «Mit Google anmelden» oder mit einem Anmeldelink per E-Mail an. Wir bearbeiten:</p>
     <ul>
-      <li>E-Mail-Adresse oder – wenn Sie bei Apple «E-Mail-Adresse verbergen» wählen – eine Apple-Relay-Adresse, eine interne Benutzerkennung und Zeitpunkte der Anmeldung;</li>
+      <li>E-Mail-Adresse oder – wenn Sie bei Apple «E-Mail-Adresse verbergen» wählen – eine Apple-Relay-Adresse, eine interne Benutzerkennung, die gewählte Anmeldeart und Zeitpunkte der Anmeldung;</li>
       <li>freiwillige Profilangaben: Stufe (Schwerpunkt- oder Grundlagenfach), Klasse (1.–4.), Kanton, Schule (aus einer Liste), Matura-Datum, Anzeigename (Vorname oder Spitzname), Tagesziel sowie Ihre Datenschutz-Einstellungen.</li>
     </ul>
-    <p>Wir fragen nie nach Geburtsdatum, Nachname, Telefonnummer oder Adresse. Bei «Mit Apple anmelden» erhalten wir von Apple nur die Angaben, die Sie freigeben.</p>
+    <p>Wir fragen nie nach Geburtsdatum, Nachname, Telefonnummer oder Adresse. Bei «Mit Apple anmelden» erhalten wir von Apple nur die Angaben, die Sie freigeben (bei mündig: die E-Mail- oder Relay-Adresse, keinen Namen). Bei «Mit Google anmelden» erhalten wir von Google Ihre Google-Konto-Kennung, Ihre E-Mail-Adresse sowie – wie Google es bei jeder Anmeldung mitliefert – Ihren Namen und die Adresse Ihres Profilbilds. mündig speichert davon die Kennung und die E-Mail-Adresse; Name und Profilbild zeigen wir nicht an und verwenden sie nicht. Für die Anmeldung selbst ist Google eigenständig verantwortlich (Datenschutzerklärung von Google: <a href="https://policies.google.com/privacy?hl=de">policies.google.com/privacy</a>).</p>
 
     <h3 id="fortschritt">3.3 Lernfortschritt und Synchronisation</h3>
     <p>Mit Konto speichern wir auf unserem Server: welche Fälle, Graphenaufgaben, Kurzfragen und Prüfungsfragen Sie bearbeitet haben, Punktzahl, ob im ersten Versuch gelöst, Anzahl Hinweise, Dauer und Zeitpunkt, die Wiederholungsplanung (wann eine Aufgabe wieder fällig ist), den daraus berechneten Lernstand pro Thema (Matura-Radar) sowie Ergebnisse der mündlichen Prüfung (Notenschätzung und pro Bewertungskriterium «erfüllt / teilweise / fehlt», ohne Ihre Antworttexte). Ihre frei formulierten Antworten im Fall-Labor bleiben auf Ihrem Gerät.</p>
@@ -199,6 +199,7 @@
           <tr><td>Supabase (Supabase Pte. Ltd., Singapur; Infrastruktur bei Amazon Web Services)</td><td>Auftragsbearbeiter: Datenbank, Anmeldung, Server-Funktionen, Speicherung der Inhalte</td><td>Datenspeicherung in Zürich (Schweiz); Fernzugriff durch Support und Betrieb aus Drittstaaten möglich</td></tr>
           <tr><td>Anthropic (Anthropic Ireland, Limited)</td><td>Auftragsbearbeiter: KI-Auswertung der mündlichen Prüfung (Ziffer 4), nur mit Einwilligung</td><td>USA und allenfalls weitere Länder</td></tr>
           <tr><td>Apple (Apple Distribution International Ltd., Irland, und Apple Inc., USA)</td><td>Eigenständig Verantwortliche: «Mit Apple anmelden», App Store und Zahlungen, Mitteilungen, Absturzberichte; Auftragsbearbeiter für unser iCloud-E-Mail-Postfach</td><td>Irland, USA und weitere Länder</td></tr>
+          <tr><td>Google (Google Ireland Ltd., Irland, und Google LLC, USA)</td><td>Eigenständig Verantwortliche: «Mit Google anmelden» (nur wenn Sie diese Anmeldeart wählen)</td><td>Irland, USA und weitere Länder</td></tr>
           <tr><td>E-Mail-Versanddienst für Anmeldelinks</td><td>Auftragsbearbeiter: Versand der Anmelde-E-Mails</td><td>Schweiz oder EU/EWR</td></tr>
           <tr><td>GitHub (GitHub, Inc.)</td><td>Bereitstellung dieser Website</td><td>USA</td></tr>
           <tr><td>Ihre Lehrperson</td><td>Nur die in Ziffer 3.4 genannten Daten, nur solange Sie Mitglied der Klasse sind</td><td>Schweiz</td></tr>
@@ -208,7 +209,7 @@
     </div>
 
     <h2 id="ausland">8. Bekanntgabe ins Ausland</h2>
-    <p>Die Datenbank von mündig liegt in der Schweiz. Eine Bekanntgabe ins Ausland erfolgt bei der KI-Auswertung (USA), bei Apple, bei der Bereitstellung dieser Website (USA) sowie bei Fernzugriffen unserer Auftragsbearbeiter. Länder der EU und des EWR bieten nach Ansicht des Bundesrates einen angemessenen Datenschutz. Für die USA gilt dies nur für Unternehmen, die unter dem Swiss-U.S. Data Privacy Framework zertifiziert sind. In allen anderen Fällen – namentlich bei Anthropic und Supabase – stützen wir uns auf die von der Europäischen Kommission genehmigten und vom Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) anerkannten Standardvertragsklauseln mit den für die Schweiz nötigen Anpassungen (Art. 16 Abs. 2 lit. d DSG). Eine Kopie der Garantien können Sie bei uns anfordern. Beachten Sie, dass Behörden in den USA unter Umständen auf Daten zugreifen können, ohne dass Ihnen dieselben Rechtsmittel wie in der Schweiz zur Verfügung stehen.</p>
+    <p>Die Datenbank von mündig liegt in der Schweiz. Eine Bekanntgabe ins Ausland erfolgt bei der KI-Auswertung (USA), bei Apple, bei Google (nur bei «Mit Google anmelden»), bei der Bereitstellung dieser Website (USA) sowie bei Fernzugriffen unserer Auftragsbearbeiter. Länder der EU und des EWR bieten nach Ansicht des Bundesrates einen angemessenen Datenschutz. Für die USA gilt dies nur für Unternehmen, die unter dem Swiss-U.S. Data Privacy Framework zertifiziert sind. In allen anderen Fällen – namentlich bei Anthropic und Supabase – stützen wir uns auf die von der Europäischen Kommission genehmigten und vom Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) anerkannten Standardvertragsklauseln mit den für die Schweiz nötigen Anpassungen (Art. 16 Abs. 2 lit. d DSG). Eine Kopie der Garantien können Sie bei uns anfordern. Beachten Sie, dass Behörden in den USA unter Umständen auf Daten zugreifen können, ohne dass Ihnen dieselben Rechtsmittel wie in der Schweiz zur Verfügung stehen.</p>
 
     <h2 id="aufbewahrung">9. Aufbewahrung und Löschung</h2>
     <div class="table-wrap">
@@ -272,7 +273,7 @@
 
     <h2 id="aenderungen">15. Änderungen</h2>
     <p>Wir passen diese Datenschutzerklärung an, wenn sich mündig oder die Rechtslage ändert. Es gilt die jeweils auf dieser Seite veröffentlichte Fassung. Bei wesentlichen Änderungen, namentlich wenn eine neue Einwilligung nötig ist, informieren wir Sie in der App.</p>
-    <p class="meta">Stand: 28. November 2026 · Version 1.0</p>
+    <p class="meta">Stand: 8. Dezember 2026 · Version 1.1</p>
   </div>
 </article>
 </main>
