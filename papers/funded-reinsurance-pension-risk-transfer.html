@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Funded Reinsurance and the Macro-Prudential Economics of Pension Risk Transfer · Ilker Aslan</title>
+<meta name="description" content="Follows bulk annuities past the insurer to cross-border funded reinsurers and their affiliated asset managers, and shows that recapture triggers and collateral haircuts rise together, so pension risk is re-intermediated rather than extinguished.">
+<link rel="canonical" href="https://ilkeraslan.github.io/papers/funded-reinsurance-pension-risk-transfer.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta name="citation_title" content="Funded Reinsurance and the Macro-Prudential Economics of Pension Risk Transfer">
+<meta name="citation_author" content="Aslan, Ilker">
+<meta name="citation_author_institution" content="Kalaidos University of Applied Sciences">
+<meta name="citation_author_orcid" content="https://orcid.org/0000-0001-9241-9420">
+<meta name="citation_publication_date" content="2026/12">
+<meta name="citation_online_date" content="2026/12">
+<meta name="citation_language" content="en">
+<meta name="citation_pdf_url" content="https://ilkeraslan.github.io/papers/Aslan_2026_Funded_Reinsurance_Pension_Risk_Transfer.pdf">
+<meta name="citation_abstract_html_url" content="https://ilkeraslan.github.io/papers/funded-reinsurance-pension-risk-transfer.html">
+<meta name="citation_keywords" content="pension risk transfer">
+<meta name="citation_keywords" content="funded reinsurance">
+<meta name="citation_keywords" content="bulk annuities">
+<meta name="citation_keywords" content="longevity risk">
+<meta name="citation_keywords" content="financial fragility">
+<meta name="citation_keywords" content="macro-prudential supervision">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Funded Reinsurance and the Macro-Prudential Economics of Pension Risk Transfer">
+<meta property="og:description" content="Follows bulk annuities past the insurer to cross-border funded reinsurers and their affiliated asset managers, and shows that recapture triggers and collateral haircuts rise together, so pension risk is re-intermediated rather than extinguished.">
+<meta property="og:url" content="https://ilkeraslan.github.io/papers/funded-reinsurance-pension-risk-transfer.html">
+<meta property="og:image" content="https://ilkeraslan.github.io/assets/og-card.jpg?v=3">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/instrument-serif-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:500;font-display:swap;src:url(../assets/fonts/ibm-plex-sans-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;src:url(../assets/fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--paper:#f3f5f7;--surface:#fff;--ink:#0f1a2a;--muted:#55627a;--line:#d5dbe3;--accent:#0d5f7c;--signal:#a86a12;
+--display:"Instrument Serif","Iowan Old Style","Palatino Linotype",Georgia,serif;--body:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,sans-serif;--mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;color-scheme:light}
+@media (prefers-color-scheme: dark){:root{--paper:#0c1420;--surface:#131e2e;--ink:#e9eef5;--muted:#9aa8bd;--line:#26354b;--accent:#6fc3de;--signal:#e0a34a;color-scheme:dark}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+.bar{border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:16px}
+.brand{font-family:var(--display);font-size:24px;color:var(--ink);text-decoration:none}
+.bar nav a{font-size:14.5px;font-weight:500;color:var(--muted);text-decoration:none}
+.bar nav a:hover{color:var(--ink)}
+main{padding:56px 0 72px}
+.kicker{font-size:14.5px;font-weight:500;color:var(--signal)}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(34px,5.4vw,52px);line-height:1.08;margin:12px 0 18px;text-wrap:balance}
+.byline{color:var(--muted);margin:0 0 26px}
+.byline b{color:var(--ink);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
+.btn{display:inline-flex;align-items:center;padding:11px 20px;border-radius:999px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn:hover{border-color:var(--accent)}
+h2{font-family:var(--display);font-weight:400;font-size:28px;margin:0 0 12px}
+.pull{margin:0 0 34px;padding:2px 0 2px 22px;border-left:2px solid var(--signal)}
+.pull p{margin:0;font-family:var(--display);font-size:clamp(25px,3.6vw,33px);line-height:1.16;text-wrap:balance}
+.abstract{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:26px 28px;margin-bottom:28px}
+.abstract p{margin:0}
+dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 18px;margin:0 0 28px;font-size:15.5px}
+dt{font-size:14.5px;font-weight:500;color:var(--muted)}
+dd{margin:0}
+.cite{font-size:15px;color:var(--muted);border-left:2px solid var(--accent);padding-left:14px}
+footer{border-top:1px solid var(--line);padding:22px 0;font-size:13.5px;color:var(--muted)}
+@media (max-width:640px){main{padding-top:36px}.abstract{padding:20px}dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:10px}.bar nav{display:none}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="brand" href="../">Ilker Aslan</a><nav><a href="../#papers">All papers</a></nav></div></header>
+<main><div class="wrap">
+<div class="kicker">Working paper</div>
+<h1>Funded Reinsurance and the Macro-Prudential Economics of Pension Risk Transfer</h1>
+<p class="byline"><b>Ilker Aslan</b> · Lecturer, Kalaidos University of Applied Sciences, Zürich</p>
+<div class="actions"><a class="btn primary" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7813660">Read on SSRN</a><a class="btn" href="Aslan_2026_Funded_Reinsurance_Pension_Risk_Transfer.pdf">Download PDF</a><a class="btn" href="../#papers">All papers</a></div>
+<section class="abstract" aria-labelledby="abs"><h2 id="abs">Abstract</h2><p>The closure of the pensions gap through bulk annuities is conventionally analysed as terminal: longevity, investment and inflation risks leave the scheme and analysis stops at the insurer&#x27;s balance sheet. The paper traces where those risks come to rest. Drawing on supervisory documents, stress tests and market data from the United Kingdom, United States and Bermuda, it shows that buy-ins and buy-outs increasingly open a chain from scheme to insurer to cross-border funded reinsurer to affiliated asset manager, whose robustness depends on financing structures rather than actuarial assumptions. Three margins of erosion emerge: collateral quality, recapture exposure and the supervisory perimeter. In the United Kingdom&#x27;s 2025 stress test, recapture from firms&#x27; largest funded reinsurance counterparties cost ten percentage points of solvency coverage. Risk transfer relocates rather than extinguishes pension risk; residual exposures lodge with policyholders, guarantee schemes and public backstops. The paper derives a macro-prudential supervisory agenda and pensions-gap implications.</p></section>
+<dl>
+<dt>Keywords</dt><dd>pension risk transfer; funded reinsurance; bulk annuities; longevity risk; financial fragility; macro-prudential supervision</dd>
+<dt>JEL</dt><dd>G22, G23, G28, E44, J32</dd>
+<dt>Version</dt><dd>December 2026</dd>
+</dl>
+<p class="cite">Cite as: Aslan, Ilker (2026). Funded Reinsurance and the Macro-Prudential Economics of Pension Risk Transfer. Working paper, December 2026. SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7813660. DOI: 10.2139/ssrn.7813660</p>
+</div></main>
+<footer><div class="wrap">© 2026 Ilker Aslan · <a href="../">ilkeraslan.github.io</a></div></footer>
+</body>
+</html>
