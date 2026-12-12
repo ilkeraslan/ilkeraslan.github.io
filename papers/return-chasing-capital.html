@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Return-Chasing Capital and the Stability of the Reinsurance Underwriting Cycle · Ilker Aslan</title>
-<meta name="description" content="Shows that the reinsurance cycle turns unstable only when capital-flow sensitivity times the share of return-chasing capital exceeds one, and estimates that product at 0.4 to 0.8 on five Guy Carpenter rate-on-line indices, so observed cycles are damped oscillations kept alive by loss shocks.">
+<title>Return-Chasing Capital, Heavy-Tailed Catastrophe Losses and the Stability of Reinsurance Prices · Ilker Aslan</title>
+<meta name="description" content="Shows that the reinsurance cycle turns unstable only when capital-flow sensitivity times the share of return-chasing capital exceeds one, that heavy-tailed catastrophe losses pass their tail index to the rate in both directions, and, on five Guy Carpenter rate-on-line indices, that this product lies between 0.4 and 0.8, so observed cycles are damped oscillations kept alive by loss shocks.">
 <link rel="canonical" href="https://ilkeraslan.github.io/papers/return-chasing-capital.html">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<meta name="citation_title" content="Return-Chasing Capital and the Stability of the Reinsurance Underwriting Cycle">
+<meta name="citation_title" content="Return-Chasing Capital, Heavy-Tailed Catastrophe Losses and the Stability of Reinsurance Prices">
 <meta name="citation_author" content="Aslan, Ilker">
 <meta name="citation_author_institution" content="Kalaidos University of Applied Sciences">
 <meta name="citation_author_orcid" content="https://orcid.org/0000-0001-9241-9420">
@@ -17,15 +17,15 @@
 <meta name="citation_language" content="en">
 <meta name="citation_pdf_url" content="https://ilkeraslan.github.io/papers/Aslan_2026_Return_Chasing_Capital.pdf">
 <meta name="citation_abstract_html_url" content="https://ilkeraslan.github.io/papers/return-chasing-capital.html">
-<meta name="citation_keywords" content="underwriting cycle">
-<meta name="citation_keywords" content="reinsurance">
-<meta name="citation_keywords" content="slow-moving capital">
-<meta name="citation_keywords" content="heterogeneous expectations">
+<meta name="citation_keywords" content="reinsurance underwriting cycle">
+<meta name="citation_keywords" content="return chasing">
 <meta name="citation_keywords" content="Neimark–Sacker bifurcation">
+<meta name="citation_keywords" content="regular variation">
 <meta name="citation_keywords" content="catastrophe risk">
+<meta name="citation_keywords" content="least absolute deviations">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Return-Chasing Capital and the Stability of the Reinsurance Underwriting Cycle">
-<meta property="og:description" content="Shows that the reinsurance cycle turns unstable only when capital-flow sensitivity times the share of return-chasing capital exceeds one, and estimates that product at 0.4 to 0.8 on five Guy Carpenter rate-on-line indices, so observed cycles are damped oscillations kept alive by loss shocks.">
+<meta property="og:title" content="Return-Chasing Capital, Heavy-Tailed Catastrophe Losses and the Stability of Reinsurance Prices">
+<meta property="og:description" content="Shows that the reinsurance cycle turns unstable only when capital-flow sensitivity times the share of return-chasing capital exceeds one, that heavy-tailed catastrophe losses pass their tail index to the rate in both directions, and, on five Guy Carpenter rate-on-line indices, that this product lies between 0.4 and 0.8, so observed cycles are damped oscillations kept alive by loss shocks.">
 <meta property="og:url" content="https://ilkeraslan.github.io/papers/return-chasing-capital.html">
 <meta property="og:image" content="https://ilkeraslan.github.io/assets/og-card.jpg?v=3">
 <meta name="twitter:card" content="summary_large_image">
@@ -73,16 +73,16 @@ footer{border-top:1px solid var(--line);padding:22px 0;font-size:13.5px;color:va
 <header class="bar"><div class="wrap"><a class="brand" href="../">Ilker Aslan</a><nav><a href="../#papers">All papers</a></nav></div></header>
 <main><div class="wrap">
 <div class="kicker">Working paper</div>
-<h1>Return-Chasing Capital and the Stability of the Reinsurance Underwriting Cycle</h1>
+<h1>Return-Chasing Capital, Heavy-Tailed Catastrophe Losses and the Stability of Reinsurance Prices</h1>
 <p class="byline"><b>Ilker Aslan</b> · Lecturer, Kalaidos University of Applied Sciences, Zürich</p>
 <div class="actions"><a class="btn primary" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7813698">Read on SSRN</a><a class="btn" href="Aslan_2026_Return_Chasing_Capital.pdf">Download PDF</a><a class="btn" href="../#papers">All papers</a></div>
-<section class="abstract" aria-labelledby="abs"><h2 id="abs">Abstract</h2><p>Property catastrophe reinsurance rates move in cycles of roughly eight years. I study a market in which the rate is set by the scarcity of deployed capital and new capital is supplied by two kinds of investor: those who allocate on the last reported margin and those who forecast from the current rate. The share of each evolves with relative forecasting performance. The steady state is stable if and only if the product of capital-flow sensitivity and the share of return-chasing capital is below one; at that threshold it loses stability through a Neimark–Sacker bifurcation and a closed curve of bounded cycles with a period between four and six years appears. Estimated on five Guy Carpenter rate-on-line indices for 1990–2026, the product lies between 0.4 and 0.8 and never reaches one. Observed cycles are therefore damped oscillations kept alive by loss shocks, and the data show no detectable switching between forecasting rules. Capital-flow sensitivity would have to rise by about two thirds for the global market to cross the threshold.</p></section>
+<section class="abstract" aria-labelledby="abs"><h2 id="abs">Abstract</h2><p>Property catastrophe reinsurance rates move in cycles of roughly eight years. I study a market in which the rate reflects the scarcity of deployed capital and investors switch, according to forecasting performance, between extrapolating the last reported margin and a costly model-based forecast. The steady state is stable when capital-flow sensitivity times the share of return-chasing capital is below one and unstable above one. The first Lyapunov coefficient of the Neimark–Sacker bifurcation has a closed form whose sign does not depend on the intensity of choice: the loss of stability is supercritical, with an explicit amplitude law, unless capital is highly mobile and model-based investors expect strong persistence. With a constant chaser share and compound Poisson losses of tail index κ, the stationary rate inherits that index, in both tails when it oscillates, and near the threshold the lower tail becomes as heavy as the upper. Catastrophe losses penalize the lagged forecast and pull least-squares autoregressions down. On five rate-on-line indices for 1990–2026 the composite lies between 0.4 and 0.8, inside the stable region, and in pooled regional indices it rose from 0.35 before 2012 to 0.75 after. At these estimates, independent annual changes understate extreme three-year rate falls.</p></section>
 <dl>
-<dt>Keywords</dt><dd>underwriting cycle; reinsurance; slow-moving capital; heterogeneous expectations; Neimark–Sacker bifurcation; catastrophe risk</dd>
-<dt>JEL</dt><dd>C62, D84, E32, G22, G23</dd>
+<dt>Keywords</dt><dd>reinsurance underwriting cycle; return chasing; Neimark–Sacker bifurcation; regular variation; catastrophe risk; least absolute deviations</dd>
+<dt>JEL</dt><dd>C22, C62, D84, G22, G23</dd>
 <dt>Version</dt><dd>December 2026</dd>
 </dl>
-<p class="cite">Cite as: Aslan, Ilker (2026). Return-Chasing Capital and the Stability of the Reinsurance Underwriting Cycle. Working paper, December 2026. SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7813698. DOI: 10.2139/ssrn.7813698</p>
+<p class="cite">Cite as: Aslan, Ilker (2026). Return-Chasing Capital, Heavy-Tailed Catastrophe Losses and the Stability of Reinsurance Prices. Working paper, December 2026. SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7813698. DOI: 10.2139/ssrn.7813698</p>
 </div></main>
 <footer><div class="wrap">© 2026 Ilker Aslan · <a href="../">ilkeraslan.github.io</a></div></footer>
 </body>
