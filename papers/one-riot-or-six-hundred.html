@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Riot or Six Hundred? Event Definitions and the Insurability of Social Unrest · Ilker Aslan</title>
+<meta name="description" content="Shows that the definition of a riot event in reinsurance treaties decides who bears contagion risk: applied to the French riots of June 2023, which cost €793 million, six definitions with the same retention yield recoveries between zero and €593 million.">
+<link rel="canonical" href="https://ilkeraslan.github.io/papers/one-riot-or-six-hundred.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta name="citation_title" content="One Riot or Six Hundred? Event Definitions and the Insurability of Social Unrest">
+<meta name="citation_author" content="Aslan, Ilker">
+<meta name="citation_author_institution" content="Kalaidos University of Applied Sciences">
+<meta name="citation_author_orcid" content="https://orcid.org/0000-0001-9241-9420">
+<meta name="citation_publication_date" content="2026/12">
+<meta name="citation_online_date" content="2026/12">
+<meta name="citation_language" content="en">
+<meta name="citation_pdf_url" content="https://ilkeraslan.github.io/papers/Aslan_2026_One_Riot_or_Six_Hundred.pdf">
+<meta name="citation_abstract_html_url" content="https://ilkeraslan.github.io/papers/one-riot-or-six-hundred.html">
+<meta name="citation_keywords" content="riots">
+<meta name="citation_keywords" content="social unrest">
+<meta name="citation_keywords" content="reinsurance">
+<meta name="citation_keywords" content="event definition">
+<meta name="citation_keywords" content="hours clause">
+<meta name="citation_keywords" content="contagion">
+<meta name="citation_keywords" content="self-exciting processes">
+<meta name="citation_keywords" content="public insurance fund">
+<meta property="og:type" content="article">
+<meta property="og:title" content="One Riot or Six Hundred? Event Definitions and the Insurability of Social Unrest">
+<meta property="og:description" content="Shows that the definition of a riot event in reinsurance treaties decides who bears contagion risk: applied to the French riots of June 2023, which cost €793 million, six definitions with the same retention yield recoveries between zero and €593 million.">
+<meta property="og:url" content="https://ilkeraslan.github.io/papers/one-riot-or-six-hundred.html">
+<meta property="og:image" content="https://ilkeraslan.github.io/assets/og-card.jpg?v=3">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/instrument-serif-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:500;font-display:swap;src:url(../assets/fonts/ibm-plex-sans-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;src:url(../assets/fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--paper:#f3f5f7;--surface:#fff;--ink:#0f1a2a;--muted:#55627a;--line:#d5dbe3;--accent:#0d5f7c;--signal:#a86a12;
+--display:"Instrument Serif","Iowan Old Style","Palatino Linotype",Georgia,serif;--body:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,sans-serif;--mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;color-scheme:light}
+@media (prefers-color-scheme: dark){:root{--paper:#0c1420;--surface:#131e2e;--ink:#e9eef5;--muted:#9aa8bd;--line:#26354b;--accent:#6fc3de;--signal:#e0a34a;color-scheme:dark}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+.bar{border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:16px}
+.brand{font-family:var(--display);font-size:24px;color:var(--ink);text-decoration:none}
+.bar nav a{font-size:14.5px;font-weight:500;color:var(--muted);text-decoration:none}
+.bar nav a:hover{color:var(--ink)}
+main{padding:56px 0 72px}
+.kicker{font-size:14.5px;font-weight:500;color:var(--signal)}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(34px,5.4vw,52px);line-height:1.08;margin:12px 0 18px;text-wrap:balance}
+.byline{color:var(--muted);margin:0 0 26px}
+.byline b{color:var(--ink);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
+.btn{display:inline-flex;align-items:center;padding:11px 20px;border-radius:999px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn:hover{border-color:var(--accent)}
+h2{font-family:var(--display);font-weight:400;font-size:28px;margin:0 0 12px}
+.pull{margin:0 0 34px;padding:2px 0 2px 22px;border-left:2px solid var(--signal)}
+.pull p{margin:0;font-family:var(--display);font-size:clamp(25px,3.6vw,33px);line-height:1.16;text-wrap:balance}
+.abstract{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:26px 28px;margin-bottom:28px}
+.abstract p{margin:0}
+dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 18px;margin:0 0 28px;font-size:15.5px}
+dt{font-size:14.5px;font-weight:500;color:var(--muted)}
+dd{margin:0}
+.cite{font-size:15px;color:var(--muted);border-left:2px solid var(--accent);padding-left:14px}
+footer{border-top:1px solid var(--line);padding:22px 0;font-size:13.5px;color:var(--muted)}
+@media (max-width:640px){main{padding-top:36px}.abstract{padding:20px}dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:10px}.bar nav{display:none}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="brand" href="../">Ilker Aslan</a><nav><a href="../#papers">All papers</a></nav></div></header>
+<main><div class="wrap">
+<div class="kicker">Working paper</div>
+<h1>One Riot or Six Hundred? Event Definitions and the Insurability of Social Unrest</h1>
+<p class="byline"><b>Ilker Aslan</b> · Lecturer, Kalaidos University of Applied Sciences, Zürich</p>
+<div class="actions"><a class="btn primary" href="Aslan_2026_One_Riot_or_Six_Hundred.pdf">Download PDF</a><a class="btn" href="../#papers">All papers</a></div>
+<section class="abstract" aria-labelledby="abs"><h2 id="abs">Abstract</h2><p>Excess-of-loss reinsurance of riot losses is written per event, and most treaties define a riot event as the losses that occur within 72 hours in one municipality or in adjoining municipalities. This paper examines how the definition allocates contagion risk between insurers and reinsurers. In a self-exciting model of unrest, a window of <i>H</i> hours captures at most the share 1 − exp(−<i>H</i>/<i>D</i>) of a wave, where <i>D</i> is the sum of its growth and decline times. The share tends to zero as the process approaches criticality, where aggregate losses are largest. Estimates from nightly counts for France (2005 and 2023), England (2011) and Chile (2019) place <i>D</i> between 1.3 and 6.2 nights, so that 72 hours capture between 42 and 92 per cent of a wave. A clause on contiguous municipalities merges separate events into one once about half of the municipalities of an area are affected, as in Paris and its inner suburbs in June 2023. For the French loss of that month (€793 million), six definitions applied at the same retention yield recoveries between zero and €593 million. The French public riot fund, which begins operation on 1 January 2027, pays a fixed share of every claim, so that its payments do not depend on the definition. At the planned contribution rate, it requires State advances within ten years with a probability of 13 to 21 per cent.</p></section>
+<dl>
+<dt>Keywords</dt><dd>riots; social unrest; reinsurance; event definition; hours clause; contagion; self-exciting processes; public insurance fund</dd>
+<dt>JEL</dt><dd>G22, G28, D74, H84, C46</dd>
+<dt>Version</dt><dd>December 2026</dd>
+</dl>
+<p class="cite">Cite as: Aslan, Ilker (2026). One Riot or Six Hundred? Event Definitions and the Insurability of Social Unrest. Working paper, December 2026. https://ilkeraslan.github.io/papers/one-riot-or-six-hundred.html</p>
+</div></main>
+<footer><div class="wrap">© 2026 Ilker Aslan · <a href="../">ilkeraslan.github.io</a></div></footer>
+</body>
+</html>
